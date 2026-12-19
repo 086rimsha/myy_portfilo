@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rimsha Fareed - Portfolio</title>
+
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- 1. Typed.js Library CDN (Yeh pehle aayegi) -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- 2. Aapki Apni Custom JS File (Yeh hamesha Typed.js ke baad aayegi) -->
+    <script src="script.js"></script>
+    </body>
+    <!-- Stylesheets & Scripts -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-badge">RF</div>
+            <span>Rimsha Fareed</span>
+        </div>
+
+        <!-- Right Controls for Mobile/Desktop -->
+        <div class="nav-controls">
+
+            <div class="hamburger" id="hamburger-btn" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+
+        <nav class="nav-container" id="nav-menu">
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#apps">Apps</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main class="hero" id="home">
+
+        <!-- LEFT CONTENT -->
+        <div class="hero-left">
+            <div class="availability-badge">
+                <span class="dot"></span>
+                <span>Available for freelance & full-time roles</span>
+            </div>
+
+            <!-- Heading me text khali rakhein aur span add karein -->
+            <h1>I'm a <span id="typed-text"></span></h1>
+
+            <p class="hero-description">
+                I build modern, responsive, and user-friendly websites with HTML, CSS, JavaScript, jQuery and Bootstrap
+                — focused on clean code, delightful UX, and fast performance.
+            </p>
+
+            <div class="cta-group">
+                <a href="img/rimshafareed_cv.pdf" target="_blank" class="btn btn-primary">
+                    <i class="fa-solid fa-arrow-down"></i> Download CV
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    Hire Me &rarr;
+                </a>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number">8+</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">JS Apps</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Responsive</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT CONTENT CARD -->
+        <div class="hero-right">
+            <div class="image-card">
+                <div class="tech-pill">&lt;/&gt; HTML • CSS • JS</div>
+                <div class="avatar-wrapper">
+                    <img src="img/girl.jpg" alt="Rimsha Fareed">
+                </div>
+                <div class="responsive-pill">
+                    <i class="fa-solid fa-square-poll-vertical"></i> Fully Responsive
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ABOUT SECTION -->
+    <main class="about-section" id="about">
+        <div class="section-badge">About Me</div>
+
+        <h1 class="main-heading">
+            <span class="heading-gradient">Passionate about</span> <span class="heading-blue">crafting the web</span>
+        </h1>
+
+        <div class="about-content">
+            <div class="image-card-container">
+                <img src="img/girl.jpg" alt="Rimsha Fareed Illustration">
+            </div>
+
+            <div class="about-text-container">
+                <p class="about-paragraph">
+                    "I am a dedicated <span class="highlight-purple">Front-End Web Developer</span> driven by the art of
+                    building intuitive, responsive, and
+                    aesthetically pleasing digital experiences. With a strong foundation in modern web technologies, I
+                    specialize in transforming complex ideas into clean, efficient code and seamless user interfaces
+                    that perform flawlessly across all devices."
+                </p>
+
+
+
+
+            </div>
+        </div>
+    </main>
+
+    <!-- EDUCATION SECTION -->
+    <main class="education-section" id="education">
+        <div class="section-badge">EDUCATION</div>
+
+        <h1 class="main-heading">
+            <span class="heading-purple">My learning</span> <span class="heading-cyan">journey</span>
+        </h1>
+
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <span class="year-badge">2024 — 2025</span>
+                <h2 class="education-title">Intermediate (Pre-Medical)</h2>
+                <p class="institution-name">Government Girls Degree College Block N, North Nazimabad</p>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <span class="year-badge">2023</span>
+                <h2 class="education-title">Matriculation</h2>
+                <p class="institution-name">Bilal Public School</p>
+            </div>
+        </div>
+    </main>
+    <!-- skill section -->
+    <section class="skills-section" id="skills">
+        <h2>What I Work With</h2>
+
+        <div class="skills-container">
+            <!-- Left Column Items -->
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>HTML5</span>
+                    <span>95%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 95%;"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>CSS3</span>
+                    <span>92%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 92%;"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>JavaScript</span>
+                    <span>85%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 85%;"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>jQuery</span>
+                    <span>80%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 80%;"></div>
+                </div>
+            </div>
+
+            <!-- Right Column Items -->
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>Responsive Design</span>
+                    <span>83%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 83%;"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>Bootstrap</span>
+                    <span>88%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 88%;"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>Git & GitHub</span>
+                    <span>82%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 82%;"></div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-info">
+                    <span>SEO</span>
+                    <span>78%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 78%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <main class="projects-section" id="projects">
+        <div class="section-badge">PROJECTS</div>
+
+        <h1 class="main-heading">Featured websites</h1>
+        <p class="sub-heading">8 responsive websites, all deployed live on Netlify with source on GitHub.</p>
+
+        <div class="projects-grid">
+            <!-- Project Card 1 -->
+            <div class="project-card">
+                <div class="card-img-wrapper">
+                    <img src="img/cp8.JPG" target="_blank" alt="Rainwater Harvest Website">
+                </div>
+                <h2 class="project-title">Rainwater Harvest</h2>
+                <p class="project-desc">Sustainable rainwater harvesting landing with dynamic stats and clean product
+                    layout.</p>
+                <div class="card-actions">
+                    <a href="https://086rimsha.github.io/Rainwater_Harvest/" class="btn-github"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://waterrain.netlify.app" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-demo">
+                        Live Demo
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="project-card">
+                <div class="card-img-wrapper">
+                    <img src="img/perfume.JPG" target="_blank" alt="Fragrance Website">
+                </div>
+                <h2 class="project-title">Fragrance Website</h2>
+                <p class="project-desc">Luxury perfume storefront with elegant typography and airy purple aesthetics.
+                </p>
+                <div class="card-actions">
+                    <a href=" https://086rimsha.github.io/my-perfume-web/" class="btn-github"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://fraggrance.netlify.app/" class="btn-demo"><i class="fa-solid fa-wand-magic-sparkles"></i>
+                        Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="project-card">
+                <div class="card-img-wrapper">
+                    <img src="img/cp3.JPG" target="_blank" alt="Ice Cream Website">
+                </div>
+                <h2 class="project-title">Ice Cream Website</h2>
+                <p class="project-desc">Playful gelato brand site with colorful hero, signature flavors and cart UI.</p>
+                <div class="card-actions">
+                    <a href="https://086rimsha.github.io/ice_web/" class="btn-github"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://rainbow-beignet-7a9f74.netlify.app/" class="btn-demo"><i
+                            class="fa-solid fa-wand-magic-sparkles"></i> Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project Card 4 -->
+            <div class="project-card">
+                <div class="card-img-wrapper">
+                    <img src="img/cp1.JPG" target="_blank" alt="Fashion Website">
+                </div>
+                <h2 class="project-title">Fashion Website</h2>
+                <p class="project-desc">Editorial fashion brand experience with cinematic hero imagery.</p>
+                <div class="card-actions">
+                    <a href=" https://086rimsha.github.io/fash_web/" class="btn-github"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://marvelous-flan-3d973a.netlify.app/" class="btn-demo"><i
+                            class="fa-solid fa-wand-magic-sparkles"></i> Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project Card 5 -->
+            <div class="project-card">
+                <div class="card-img-wrapper">
+                    <img src="img/cp6.JPG" target="_blank" alt="Shoes Website">
+                </div>
+                <h2 class="project-title">Shoes Website</h2>
+                <p class="project-desc">Modern sneaker product page with bold typography and vibrant product shots.</p>
+                <div class="card-actions">
+                    <a href="https://086rimsha.github.io/shoe_web/" class="btn-github"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://meek-hamster-ba6e6f.netlify.app/" class="btn-demo"><i
+                            class="fa-solid fa-wand-magic-sparkles"></i> Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project Card 6 -->
+            <div class="project-card">
+                <div class="card-img-wrapper">
+                    <img src="img/cp4.JPG" target="_blank" alt="Jewellery Website">
+                </div>
+                <h2 class="project-title">Jewellery Website</h2>
+                <p class="project-desc">Refined gold jewellery boutique with cinematic hero and collection browser.</p>
+                <div class="card-actions">
+                    <a href="https://086rimsha.github.io/jewllery_web/" class="btn-github"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://leafy-heliotrope-d5f4f5.netlify.app/" class="btn-demo"><i
+                            class="fa-solid fa-wand-magic-sparkles"></i> Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project Card 7 -->
+            <div class="project-card">
+                <div class="card-img-wrapper">
+                    <img src="img/cp2.JPG" target="_blank" alt="Health Website">
+                </div>
+                <h2 class="project-title">Health Website</h2>
+                <p class="project-desc">Next-gen healthcare landing with diagnostic stats and clean SaaS layout.</p>
+                <div class="card-actions">
+                    <a href="https://086rimsha.github.io/health_web/" class="btn-github"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://spiffy-beignet-751eb6.netlify.app/" class="btn-demo"><i
+                            class="fa-solid fa-wand-magic-sparkles"></i> Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project Card 8 -->
+            <div class="project-card">
+                <div class="card-img-wrapper">
+                    <img src="img/cp5.JPG" target="_blank" alt="Nail & Nail Art">
+                </div>
+                <h2 class="project-title">Nail & Nail Art</h2>
+                <p class="project-desc">Luxury nail studio site with virtual polish try-on and booking flow.</p>
+                <div class="card-actions">
+                    <a href="https://086rimsha.github.io/nail_web/" class="btn-github"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://iridescent-marigold-4a710a.netlify.app/" class="btn-demo"><i class="fa-solid fa-wand-magic-sparkles"></i> Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- JAVASCRIPT APPS SECTION -->
+    <main class="apps-section" id="apps">
+        <div class="section-badge">JAVASCRIPT APPS</div>
+
+        <h1 class="main-heading">Additional applications</h1>
+
+        <div class="apps-grid">
+            <div class="app-card">
+                <div class="app-icon">
+                    <div class="counter-icon-text">1 2<br>3 4</div>
+                </div>
+                <h2 class="app-title">Counter App</h2>
+                <p class="app-desc">Interactive counter with increment, decrement and reset — a JS fundamentals
+                    showcase.</p>
+                <span class="app-tag">Built with vanilla JavaScript</span>
+            </div>
+
+            <div class="app-card">
+                <div class="app-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <h2 class="app-title">Marksheet System</h2>
+                <p class="app-desc">Student result generator computing totals, percentages and grades.</p>
+                <span class="app-tag">Built with vanilla JavaScript</span>
+            </div>
+
+            <div class="app-card">
+                <div class="app-icon">
+                    <i class="fa-solid fa-receipt"></i>
+                </div>
+                <h2 class="app-title">Bill Generator</h2>
+                <p class="app-desc">Dynamic bill generator with itemized totals and printable receipt output.</p>
+                <span class="app-tag">Built with vanilla JavaScript</span>
+            </div>
+        </div>
+    </main>
+
+
+
+    <section class="contact-section" id="contact">
+        <div class="contact-header">
+            <h2>Let’s build something <span>together</span></h2>
+            <p>Have a project in mind or want to collaborate? Feel free to reach out!</p>
+        </div>
+
+        <div class="contact-container">
+
+            <!-- LEFT SIDE: Contact Info & Social Links -->
+            <div class="contact-info-wrapper">
+
+                <!-- Info Card 1: Email -->
+                <!-- Whole Card Clickable Email Link -->
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rimshafareed684@gmail.com" target="_blank"
+                    class="info-card">
+                    <div class="icon-box">
+                        <i class="fa-regular fa-envelope"></i>
+                    </div>
+                    <div class="info-text">
+                        <span class="label">EMAIL</span>
+                        <span class="value">rimshafareed684@gmail.com</span>
+                    </div>
+                </a>
+
+
+                <!-- Info Card 2: Phone -->
+                <!-- Whole Card Clickable Link to WhatsApp Chat -->
+                <a href="https://wa.me/923363664630" target="_blank" class="info-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <div class="info-text">
+                        <span class="label">PHONE</span>
+                        <span class="value">+92 336 3664630</span>
+                    </div>
+                </a>
+
+                <!-- Info Card 3: Live Projects -->
+                <div class="info-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <div class="info-text">
+                        <span class="label">LIVE PROJECTS</span>
+                        <span class="value">8 deployed on Netlify</span>
+                    </div>
+                </div>
+
+                <!-- Social Media Links (GitHub, LinkedIn, Indeed, WhatsApp) -->
+                <div class="social-links">
+                    <a href="https://github.com" target="_blank" title="GitHub" class="social-icon github">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" title="LinkedIn" class="social-icon linkedin">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://indeed.com" target="_blank" title="Indeed" class="social-icon indeed">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </a>
+                    <a href="https://wa.me/923363664630" target="_blank" title="WhatsApp" class="social-icon whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE: Contact Form -->
+            <div class="form-container">
+                <form id="contactForm">
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label>YOUR NAME</label>
+                            <input type="text" id="name" placeholder="e.g. John Doe" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label>EMAIL</label>
+                            <input type="email" id="email" placeholder="Enter Your Email" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label>PHONE (OPTIONAL)</label>
+                            <input type="tel" id="phone" placeholder="+1 555 123 4567">
+                        </div>
+
+                        <div class="input-group">
+                            <label>MESSAGE</label>
+                            <textarea id="message" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Send Message &rarr;
+                    </button>
+
+
+
+                    <!-- Custom Popup Modal -->
+                    <div id="customModal" class="modal-overlay">
+                        <div class="modal-card">
+                            <div class="modal-icon">✔</div>
+                            <h3>Thank you!</h3>
+                            <p>Your message has been sent successfully.</p>
+                            <button id="closeModalBtn" class="modal-btn">OK</button>
+                        </div>
+                    </div>
+
+            </div>
+
+        </div>
+    </section>
+
+</body>
+
+</html>
+
+<!-- SINGLE SCROLL TO TOP BUTTON -->
+<button class="scroll-top-btn" id="scrollTopBtn" title="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-left">
+            <div class="logo-badge">RF</div>
+            <span class="copyright-text">&copy; 2026 Rimsha Fareed. All rights reserved.</span>
+        </div>
+
+        <div class="footer-right">
+            <span>Crafted with</span>
+            <i class="fa-solid fa-heart heart-icon"></i>
+        </div>
+    </div>
+</footer>
+
+</body>
+
+</html>
